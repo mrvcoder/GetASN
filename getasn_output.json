@@ -1,0 +1,20 @@
+{
+  "domains": [
+    {
+      "domain": "ftp.vipsecurity.zone",
+      "ip": "188.114.96.3",
+      "asn": "13335",
+      "is_cdn": "true",
+      "cidr": "188.114.96.0/24",
+      "name": "CLOUDFLARENET"
+    },
+    {
+      "domain": "ftp.vipsecurity.zone",
+      "ip": "188.114.97.3",
+      "asn": "13335",
+      "is_cdn": "true",
+      "cidr": "188.114.97.0/24",
+      "name": "CLOUDFLARENET"
+    }
+  ]
+}
